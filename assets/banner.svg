@@ -1,57 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="0xM44k: security tools, web and mobile apps, MCP research">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="0xM44k. Security tools, web and mobile apps, and MCP.">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#05070a"/>
-      <stop offset="1" stop-color="#0a0f16"/>
+      <stop offset="0" stop-color="#07090d"/>
+      <stop offset="1" stop-color="#101820"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#00f3ff"/>
-      <stop offset="1" stop-color="#00ff88"/>
+      <stop offset="0" stop-color="#7ee0ff"/>
+      <stop offset="1" stop-color="#b6f27c"/>
     </linearGradient>
-    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
-      <path d="M34 0H0V34" fill="none" stroke="#17202b" stroke-width="1"/>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#1c2833" stroke-width="1"/>
     </pattern>
-    <clipPath id="frame"><rect x="0" y="0" width="1200" height="300" rx="14"/></clipPath>
+    <clipPath id="frame"><rect width="1200" height="300" rx="16"/></clipPath>
   </defs>
-
   <g clip-path="url(#frame)">
     <rect width="1200" height="300" fill="url(#bg)"/>
-    <rect width="1200" height="300" fill="url(#grid)" opacity="0.6"/>
-
-    <!-- sweeping scan line -->
-    <rect x="-220" y="0" width="220" height="300" fill="#00f3ff" opacity="0.06">
-      <animate attributeName="x" from="-220" to="1200" dur="6s" repeatCount="indefinite"/>
+    <rect width="1200" height="300" fill="url(#grid)" opacity="0.45"/>
+    <rect x="0" y="0" width="8" height="300" fill="url(#accent)"/>
+    <text x="56" y="78" font-family="ui-monospace, 'Cascadia Mono', 'Segoe UI Mono', monospace" font-size="15" letter-spacing="4" fill="#8ea0b3">SECURITY TOOLS</text>
+    <text x="56" y="168" font-family="'Segoe UI', Inter, sans-serif" font-size="92" font-weight="700" letter-spacing="-2" fill="#f4f7fb">0xM44k</text>
+    <rect x="58" y="188" height="3" fill="url(#accent)">
+      <animate attributeName="width" from="0" to="280" dur="0.9s" fill="freeze"/>
     </rect>
-
-    <!-- corner reticles -->
-    <path d="M24 18H60M24 18V54" stroke="#00f3ff" stroke-width="2" fill="none" opacity="0.8"/>
-    <path d="M1176 282H1140M1176 282V246" stroke="#00ff88" stroke-width="2" fill="none" opacity="0.8"/>
-
-    <!-- mono tag -->
-    <text x="64" y="70" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="15" letter-spacing="6" fill="#5d6b7e">SYS://0xM44k.SEC</text>
-
-    <!-- name -->
-    <text x="60" y="168" font-family="'Segoe UI',Syne,Inter,sans-serif" font-size="92" font-weight="800" letter-spacing="-2" fill="#e7ecf3">0xM44k</text>
-    <!-- underline reveal -->
-    <rect x="62" y="186" width="0" height="4" fill="url(#accent)">
-      <animate attributeName="width" from="0" to="430" dur="1.4s" fill="freeze" calcMode="spline" keySplines="0.2 0.7 0.3 1" keyTimes="0;1" values="0;430"/>
-    </rect>
-
-    <!-- role -->
-    <text x="64" y="232" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="24" textLength="690" lengthAdjust="spacingAndGlyphs" fill="#9aa7b8">Security tools <tspan fill="#00f3ff">//</tspan> Web and mobile apps <tspan fill="#00f3ff">//</tspan> MCP</text>
-
-    <!-- blinking cursor -->
-    <rect x="762" y="214" width="12" height="22" fill="#00ff88">
-      <animate attributeName="opacity" values="1;1;0;0" dur="1s" repeatCount="indefinite" keyTimes="0;0.5;0.5;1"/>
-    </rect>
-
-    <!-- stat chips -->
-    <g font-family="'JetBrains Mono',ui-monospace,monospace" font-size="13" fill="#9aa7b8">
-      <rect x="800" y="60" width="150" height="30" rx="6" fill="#0e1620" stroke="#17202b"/><text x="816" y="80" textLength="56" lengthAdjust="spacingAndGlyphs">8 tools</text>
-      <rect x="960" y="60" width="184" height="30" rx="6" fill="#0e1620" stroke="#17202b"/><text x="976" y="80" textLength="88" lengthAdjust="spacingAndGlyphs">open source</text>
-      <rect x="800" y="100" width="150" height="30" rx="6" fill="#0e1620" stroke="#17202b"/><text x="816" y="120" textLength="104" lengthAdjust="spacingAndGlyphs">offline-first</text>
-      <rect x="960" y="100" width="184" height="30" rx="6" fill="#0e1620" stroke="#17202b"/><text x="976" y="120" textLength="152" lengthAdjust="spacingAndGlyphs">auditable by design</text>
-    </g>
+    <text x="56" y="236" font-family="'Segoe UI', Inter, sans-serif" font-size="22" fill="#c5d0dc">Web and mobile apps <tspan fill="#7ee0ff">/</tspan> MCP <tspan fill="#7ee0ff">/</tspan> 15 tools</text>
   </g>
-  <rect x="0.5" y="0.5" width="1199" height="299" rx="14" fill="none" stroke="#17323f"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="16" fill="none" stroke="#243140"/>
 </svg>
