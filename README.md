@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="0xM44k: security tools, web and mobile apps, MCP research" width="100%">
+  <img src="assets/banner.svg" alt="0xM44k. Security tools, web and mobile apps, and MCP. The card names scopekeeper, ruleglass, and mcp-lantern." width="100%">
 </p>
 
 <p align="center">
