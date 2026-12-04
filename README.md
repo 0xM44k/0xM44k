@@ -26,6 +26,13 @@ The repositories below are personal projects. You can read the code, run the tes
 | [**lockdiff**](https://github.com/0xM44k/lockdiff) | Compares npm, Yarn or pnpm lockfiles for changed hashes, new download hosts and new install scripts |
 | [**cryptoscan**](https://github.com/0xM44k/cryptoscan) | Lists the cryptography in a codebase and ranks what to migrate first for post-quantum |
 | [**tabletop**](https://github.com/0xM44k/tabletop) | Turns a short description of your systems into an incident response exercise you can run offline |
+| [**static-triage**](https://github.com/0xM44k/static-triage) | Scores a Windows PE, an ELF, or a script from its bytes. It does not run the file |
+| [**yara-analysis-lab**](https://github.com/0xM44k/yara-analysis-lab) | Compiles a small rule set and scans a file. The sample is not executed |
+| [**ml-malware-classifier**](https://github.com/0xM44k/ml-malware-classifier) | Trains a logistic model on features measured from lab-built PE files |
+| [**ids-ips**](https://github.com/0xM44k/ids-ips) | Replays a capture and records a simulated block. The host firewall is not changed |
+| [**ddos-mitigation**](https://github.com/0xM44k/ddos-mitigation) | Replays a capture and rate-limits a noisy source. Nothing is sent |
+| [**arp-defender**](https://github.com/0xM44k/arp-defender) | Reports an ARP binding conflict and does not block the claimed IP |
+| [**dns-tunnel-detector**](https://github.com/0xM44k/dns-tunnel-detector) | Alerts on a DNS query only when the name and the query behavior both look wrong |
 
 Most are written in Python and have no third-party dependencies. tracecheck is written in Go.
 
