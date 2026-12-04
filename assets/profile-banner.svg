@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="0xM44k. Security tools, web and mobile apps, and MCP. Fifteen tools.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07090d"/>
+      <stop offset="0.55" stop-color="#101820"/>
+      <stop offset="1" stop-color="#0c1412"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8ae7ff"/>
+      <stop offset="1" stop-color="#c6f58a"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="320" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <path d="M0 260 H1200" stroke="#1c2833" stroke-width="1"/>
+    <rect x="0" y="0" width="7" height="320" fill="url(#accent)"/>
+
+    <text x="48" y="72" font-family="ui-monospace, 'Cascadia Mono', monospace" font-size="14" letter-spacing="3.5" fill="#8ea0b3">SECURITY TOOLS</text>
+    <text x="44" y="158" font-family="'Segoe UI', Inter, sans-serif" font-size="84" font-weight="700" letter-spacing="-2.5" fill="#f4f7fb">0xM44k</text>
+    <text x="48" y="206" font-family="'Segoe UI', Inter, sans-serif" font-size="22" fill="#c5d0dc">Web and mobile apps <tspan fill="#8ae7ff">/</tspan> MCP</text>
+    <text x="48" y="292" font-family="ui-monospace, 'Cascadia Mono', monospace" font-size="15" fill="#8ea0b3">15 tools <tspan fill="#243140">  ·  </tspan> Python and Go <tspan fill="#243140">  ·  </tspan> read the limit in each README</text>
+
+    <g>
+      <rect x="690" y="36" width="466" height="214" rx="14" fill="#0c1218" stroke="#243140"/>
+      <circle cx="714" cy="58" r="5" fill="#3a4654"/>
+      <circle cx="732" cy="58" r="5" fill="#3a4654"/>
+      <circle cx="750" cy="58" r="5" fill="#8ae7ff"/>
+      <text x="770" y="63" font-family="ui-monospace, 'Cascadia Mono', monospace" font-size="13" fill="#8ea0b3">lab</text>
+
+      <text x="714" y="104" font-family="ui-monospace, 'Cascadia Mono', monospace" font-size="16" fill="#8ae7ff">scopekeeper</text>
+      <text x="714" y="126" font-family="'Segoe UI', Inter, sans-serif" font-size="15" fill="#d5dee8">Refuse a target outside the written scope</text>
+
+      <text x="714" y="162" font-family="ui-monospace, 'Cascadia Mono', monospace" font-size="16" fill="#c6f58a">ruleglass</text>
+      <text x="714" y="184" font-family="'Segoe UI', Inter, sans-serif" font-size="15" fill="#d5dee8">Show which firewall rule decides the packet</text>
+
+      <text x="714" y="220" font-family="ui-monospace, 'Cascadia Mono', monospace" font-size="16" fill="#f4f7fb">mcp-lantern</text>
+      <text x="714" y="242" font-family="'Segoe UI', Inter, sans-serif" font-size="15" fill="#d5dee8">Find server pairs that can leak data</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="18" fill="none" stroke="#243140"/>
+</svg>
